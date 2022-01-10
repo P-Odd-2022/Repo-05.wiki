@@ -1,7 +1,7 @@
 # Automatic Design Making Bot
 
 1. _**Need Statement**_: In an art craft supply store,there is a need for a machine that can draw different shapes or patterns.
-2. _Designers_:Ajeet Shynavad,Suman Patil,Ananya,Goutam Giriraddi.
+2. _Designers_:Ananya,Suman Patil,Ajeet Shynavad,Goutam Giriraddi.
 3. _Clients_:Mr. Prasanth Udapudi
 
 |Sl. No.|Questions|Answer|Objective/Constraint/Functions|
