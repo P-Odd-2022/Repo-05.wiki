@@ -3,9 +3,6 @@
 1. _**Need Statement**_: _In an art craft supply store,there is a need for a machine that can draw different shapes or patterns_.
 2. **Designers**:_Ananya,Suman Patil,Ajeet Shyanavad,Goutam Giriraddi_
 3. **Clients**:_Mr. Prashant Udapudi_
-#  Pertinent information gathering 
-|Sl.No.|Components or Parts used|Mechanism/working principle identified|Links|
-|------|------------------------|--------------------------------------|-----|
 
 |Sl. No.|Questions|Answer|Objective/Constraint/Functions|
 |-------|---------|------|------------------------------|
