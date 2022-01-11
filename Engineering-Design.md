@@ -1,8 +1,8 @@
-# Automatic Design Making Bot
+# Automatic Pattern Making Pot
 
-1. _**Need Statement**_: In an art craft supply store,there is a need for a machine that can draw different shapes or patterns.
-2. _Designers_:Ananya,Suman Patil,Ajeet Shyanavad,Goutam Giriraddi.
-3. _Clients_:Mr. Prashant Udapudi
+1. _**Need Statement**_: _In an art craft supply store,there is a need for a machine that can draw different shapes or patterns_.
+2. **Designers**:_Ananya,Suman Patil,Ajeet Shyanavad,Goutam Giriraddi_
+3. **Clients**:_Mr. Prashant Udapudi_
 
 |Sl. No.|Questions|Answer|Objective/Constraint/Functions|
 |-------|---------|------|------------------------------|
@@ -17,12 +17,17 @@
 |9.|Is the machine user friendly|Yes|Objective|
 |10.|What other features are expected?|Alerting after completion|Function|
 
+## IDENTIFING OBJECTIVES:
+
 |Sl.No|Objectives|
 |-----|----------|
 |1.|Machine should be automatic|
 |2.|Machine should be portable|
 |3.|Machine should be battery based|
 |4.|Machine is user friendly|
+|5.|Machine is hygenic|
+
+## IDENTIFYING CONSTRAINTS:
 
 |Sl.No|Constraints|
 |-----|-----------|
@@ -31,4 +36,11 @@
 |3.|Time of usage be 2-3 hrs|
 |4.|Cost be within 5000|
 
+## IDENTIFYING FUNCTIONS:
+
+|Sl.No|Functions|
+|-----|---------|
+|1.|Alerting after completion|
+
+**Problem defination**:Design a Automatic Pattern Making Pot,which is hygienic,it should be portable and user friendly,it runs through battery.Machine should be light weight,it should not exceed 1.5*1.5*1 feet,usage of the machine be within 2-3 hrs,to build the machine budget should not exceed Rs.5000.Machine should indicate the user after design process is completed.
 
