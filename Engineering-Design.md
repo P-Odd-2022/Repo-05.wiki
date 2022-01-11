@@ -1,4 +1,4 @@
-# Automatic Pattern Making Pot
+ # Automatic Pattern Drawing Pot
 
 1. _**Need Statement**_: _In an art craft supply store,there is a need for a machine that can draw different shapes or patterns_.
 2. **Designers**:_Ananya,Suman Patil,Ajeet Shyanavad,Goutam Giriraddi_
@@ -42,5 +42,5 @@
 |-----|---------|
 |1.|Alerting after completion|
 
-**Problem defination**:Design a Automatic Pattern Making Pot,which is hygienic,it should be portable and user friendly,it runs through battery.Machine should be light weight,it should not exceed 1.5*1.5*1 feet,usage of the machine be within 2-3 hrs,to build the machine budget should not exceed Rs.5000.Machine should indicate the user after design process is completed.
+**Problem defination**:Design a Automatic Pattern Drawing Pot,which is hygienic,it should be portable and user friendly,it runs through battery.Machine should be light weight,it should not exceed 1.5*1.5*1 feet,usage of the machine be within 2-3 hrs,to build the machine budget should not exceed Rs.5000.Machine should indicate the user after design process is completed.
 
