@@ -6,3 +6,8 @@
 |2.|Suman Patil|01FE21BCS281|1611|01fe21bcs281@kletech.ac.in|
 |3.|Ajeet Shyanavad|01FE21BCS277|1607|01fe21bcs277@kletech.ac.in|7892419609|
 |4.|Goutam Giriraddi|01FE21BEC240|1649|01fe21bec240@kletech.ac.in|9380027973|
+
+# Pertinent Information Gathering
+
+## NEED STATEMENT
+A 
