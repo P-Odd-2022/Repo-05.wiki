@@ -10,4 +10,7 @@
 # Pertinent Information Gathering
 
 ## NEED STATEMENT
-A 
+
+In an art craft supply store,there is a need for a machine that can draw different shapes or patterns.
+
+|Sl.No|Components or parts used|Links|
