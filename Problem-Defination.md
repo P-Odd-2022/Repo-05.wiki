@@ -13,9 +13,11 @@
 |5.|What is the maximum time of usage per day?|2-3 hrs|Constraint|
 |6.|Is it electrical or battery based|Battery|Objective|
 |7.|What should be the cost?|Within 5000|Constraint|
-|8.|What is required for completion of pattern|
+|8.|Does the machine indicate power?|Yes|Function|
 |9.|Is the machine user friendly|Yes|Objective|
 |10.|What other features are expected?|Alerting after completion|Function|
+|11.|Will there be place for storage of pens/markers?|Yes|Function|
+|12.|Does the machine sense paper?|Yes|Function|
 
 ## IDENTIFING OBJECTIVES:
 
@@ -41,6 +43,9 @@
 |Sl.No|Functions|
 |-----|---------|
 |1.|Alerting after completion|
+|2.|machine senses paper|
+|3.|machine indicating power|
+|4.|storing of pens/markers|
 
-**Problem defination**:Design a Automatic Pattern Drawing Bot,which is hygienic,it should be portable and user friendly,it runs through battery.Machine should be light weight,it should not exceed 1.5*1.5*1 feet,usage of the machine be within 2-3 hrs,to build the machine budget should not exceed Rs.5000.Machine should indicate the user after design process is completed.
+**Problem defination**:Design a Automatic Pattern Drawing Bot,which is hygienic,it should be portable and user friendly,it runs through battery.Machine should be light weight,it should not exceed 1.5*1.5*1 feet,usage of the machine be within 2-3 hrs,to build the machine budget should not exceed Rs.5000.Machine should indicate the user after design process is completed,it indicates power and has the facility for storage of pens/markers and also senses the paper.
 
