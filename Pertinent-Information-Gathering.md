@@ -12,5 +12,13 @@
 ## NEED STATEMENT
 
 In an art craft supply store,there is a need for a machine that can draw different shapes or patterns.
-
-|Sl.No|Components or parts used|Links|
+## MECHANICAL COMPONENTS
+|SL.No|Components or parts used|Links|
+|-----|------------------------|-----|
+|1.|MGN15H Linear rail|  |
+|2.|Linear Rod 6mm|  |
+|3.|Linear Bearing 6mm|  |
+|4.|GT2 Belt+Tooth Pulley| |
+|5.|GT2 Idler Pulley| |
+|6.|Spacer Nuts|  |
+|7.|Bolts and Nuts set+flat head screws 3*16mm|  |
