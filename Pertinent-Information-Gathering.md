@@ -21,4 +21,14 @@ In an art craft supply store,there is a need for a machine that can draw differe
 |4.|GT2 Belt+Tooth Pulley| 
 |5.|GT2 Idler Pulley| 
 |6.|Spacer Nuts|  
-|7.|Bolts and Nuts set+flat head screws 3*16mm|  
+|7.|Bolts and Nuts set+flat head screws 3*16mm|
+## ELECTRONIC COMPONENTS 
+|SL.No|Components or parts used|
+|-----|------------------------|
+|1.|Stepper motors-NEMA 17|
+|2.|A4988 Stepper Driver|
+|3.|Servo motor|
+|4.|Arduino CNC shield|
+|5.|Arduino Uno|
+|6.|Limit Switch|
+|7.|DC power supply|
