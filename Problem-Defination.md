@@ -2,7 +2,7 @@
 
 1. _**Need Statement**_: _In an art craft supply store,there is a need for a machine that can draw different shapes or patterns_.
 2. **Designers**:_Ananya,Suman Patil,Ajeet Shyanavad,Goutam Giriraddi_
-3. **Clients**:_Mr. Prashant Udapudi_
+3. **Client**:_Mr. Prashant Udapudi_
 
 |Sl. No.|Questions|Answer|Objective/Constraint/Functions|
 |-------|---------|------|------------------------------|
@@ -29,6 +29,8 @@
 |4.|Machine is user friendly|
 |5.|Machine is hygenic|
 
+**Problem defination 1.1**:Design a Automatic Pattern Drawing Bot,which is hygienic,it should be portable and user friendly,it runs through battery.
+
 ## IDENTIFYING CONSTRAINTS:
 
 |Sl.No|Constraints|
@@ -37,6 +39,8 @@
 |2.|Size of machine be 1.5 ft*1.5 ft*1 ft|
 |3.|Time of usage be 2-3 hrs|
 |4.|Cost be within 5000|
+
+**Problem defination 1.2**::Design a Automatic Pattern Drawing Bot,which is hygienic,it should be portable and user friendly,it runs through battery.Machine should be light weight,it should not exceed 1.5*1.5*1 feet,usage of the machine be within 2-3 hrs,to build the machine budget should not exceed Rs.5000.
 
 ## IDENTIFYING FUNCTIONS:
 
@@ -47,5 +51,5 @@
 |3.|machine indicating power|
 |4.|storing of pens/markers|
 
-**Problem defination**:Design a Automatic Pattern Drawing Bot,which is hygienic,it should be portable and user friendly,it runs through battery.Machine should be light weight,it should not exceed 1.5*1.5*1 feet,usage of the machine be within 2-3 hrs,to build the machine budget should not exceed Rs.5000.Machine should indicate the user after design process is completed,it indicates power and has the facility for storage of pens/markers and also senses the paper.
+**Problem defination 1.3**:Design a Automatic Pattern Drawing Bot,which is hygienic,it should be portable and user friendly,it runs through battery.Machine should be light weight,it should not exceed 1.5*1.5*1 feet,usage of the machine be within 2-3 hrs,to build the machine budget should not exceed Rs.5000.Machine should indicate the user after design process is completed,it indicates power and has the facility for storage of pens/markers and also senses the paper.
 
