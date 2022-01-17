@@ -1,5 +1,3 @@
-
-***
 # TEAM INFORMATION
 
 |Sl.No|Student Name|SRN|Roll No.|E mail|Contact No.|
