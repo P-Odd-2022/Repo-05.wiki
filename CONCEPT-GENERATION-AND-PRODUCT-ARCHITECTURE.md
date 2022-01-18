@@ -33,3 +33,6 @@
 |3.|Alerts|LED Lights![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpoKD9NZSeLY0_kx8xR4hjEQEVWfsVqoT41Q&usqp=CAU)|Speakers![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5x83rSJwUTDOgqVESfe1fMFjoWep8XFeUGw&usqp=CAU)|Buzzers![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_SYJzyqvJXfBg0VG2-ciQ09zR0XmiiqC1aQ&usqp=CAU)|Screen display![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzYKLyy93nGT4h1rHcjsMY_F67W5nGuXT0Gw&usqp=CAU)|
 |4.|Materials Used for support|3-D printed Parts|Plywood|Cardboard|Glass|
 |5.|Patterns|Geometric pattern|Animals|Plants|Buildings|
+
+## GENERATED CONCEPTS
+1. 
