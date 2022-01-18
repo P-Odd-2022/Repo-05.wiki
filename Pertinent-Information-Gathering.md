@@ -43,7 +43,9 @@ easiest way. The auto writer works by having a hard disk
 for storing a large amount of data and three plates that 
 rotate and caught by two sliders that then pull the spring 
 loaded hand to draw the desire shape.
-## Goals-
+
+![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCVTQZaB9Wh4-hD7VyfyCsAHYor91LfJmXjA&usqp=CAU)
+## GOALS-
 The Goal of this project are:
 
 •This Automated writing and drawing device is 
