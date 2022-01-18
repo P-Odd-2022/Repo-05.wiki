@@ -35,5 +35,10 @@
 |5.|Patterns|Geometric pattern|Animals|Plants|Buildings|
 
 ## GENERATED CONCEPTS
-CONCEPT NO 1 ![.](https://raw.githubusercontent.com/P-Odd-2022/Repo-05/d8f82534797840b2f9ba4899396d9f15a96135e6/MODEL%201.jpeg)
-CONCEPT NO 2 ![.](https://github.com/P-Odd-2022/Repo-05/blob/main/MODEL%201.3.jpeg?raw=true)
+**CONCEPT NO 1** ![.](https://raw.githubusercontent.com/P-Odd-2022/Repo-05/d8f82534797840b2f9ba4899396d9f15a96135e6/MODEL%201.jpeg)
+
+
+**CONCEPT NO 2** ![.](https://github.com/P-Odd-2022/Repo-05/blob/main/MODEL%201.3.jpeg?raw=true)
+
+
+**CONCEPT NO 3** ![.](https://github.com/P-Odd-2022/Repo-05/blob/main/MODEL%201.2.jpeg?raw=true)
