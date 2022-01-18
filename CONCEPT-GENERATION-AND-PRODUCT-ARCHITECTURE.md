@@ -25,3 +25,10 @@
 |  |   |Turn off the device|
 # FUNCTION TREE
 # MORPHOLOGICAL CHART
+|SL.NO|FUNCTIONS|MEANS-1|MEANS-2|MEANS-3|MEANS-4|
+|-----|---------|-------|-------|-------|-------|
+|1.|Power Source|lithium-ion Battery|Electric mains|Battery|
+|2.|Power Control|Touch Sensor|Switch|Mobile Application|Sound sensor|
+|3.|Alerts|LED Bulbs|Speakers|Buzzers|Screen display|
+|4.|Materials Used for support|3-D printed Parts|Plywood|Cardboard|Glass|
+|5.|Patterns|Geometric pattern|Animals|Plants|Buildings|
