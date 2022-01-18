@@ -35,4 +35,4 @@
 |5.|Patterns|Geometric pattern|Animals|Plants|Buildings|
 
 ## GENERATED CONCEPTS
-1. 
+CONCEPT NO 1 ![.](https://raw.githubusercontent.com/P-Odd-2022/Repo-05/d8f82534797840b2f9ba4899396d9f15a96135e6/MODEL%201.jpeg)
