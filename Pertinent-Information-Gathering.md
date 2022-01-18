@@ -2,7 +2,8 @@
 
 |Sl.No|Student Name|SRN|Roll No.|E mail|
 |-----|------------|---|--------|------|
-|1.|Ananya|01FE21BCS317|1662|01fe21bcs317@kletech.ac.in|
+|1.|Ananya
+Basarigidad|01FE21BCS317|1662|01fe21bcs317@kletech.ac.in|
 |2.|Suman Patil|01FE21BCS281|1611|01fe21bcs281@kletech.ac.in|
 |3.|Ajeet Shyanavad|01FE21BCS277|1607|01fe21bcs277@kletech.ac.in|
 |4.|Goutam Giriraddi|01FE21BEC240|1649|01fe21bec240@kletech.ac.in|
