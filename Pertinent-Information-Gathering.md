@@ -12,8 +12,80 @@
 ## NEED STATEMENT
 
 In an art craft supply store,there is a need for a machine that can draw different shapes or patterns.
-#
+##  INTRODUCTION
+General Description-
+We have the technologies like automatic speech writing 
+machine, TTS, speech to text output, printers, scanners, 
+etc. But the basic problem is it only writes only those fonts 
+which the computer already has. That is Roman, Calibri, 
+Arial, Impact, Georgia, etc. We want a machine which can
+write the full matter on a page by the ink of pen in our own 
+personal hand writing. By using the concepts like CNC 
+machines, wooden CNCs which make the design on wood 
+by giving accurate feed to the driller . Similarly, we can 
+use this Technology to make a machine for writing as well as making pattern 
+purpose also.
+
+![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_AWwtC26Tj_36buaPKKP7UgDuIWw1iAiFvQ&usqp=CAU)
+## LITERATURE SURVEY
+Basically, some of the physically challenged people who 
+are able to think but unable to write due their inability. In 
+order to over come this difficulty the auto writing 
+machine is designed to sense their thinking using a brain 
+sensor and there by converted to voice by signal using the 
+transducer. This voice signal will be set as input to auto writing machine which has the ability to access the voice
+and process it. GAKKEN a Japanese company which was 
+started in the year 1946, developed the large mechanical
+hand. The GAKKEN auto writing machine consist of a 
+hand when you stick a pen to its holder will write the 
+characters. A research is to use an autopen for writing in 
+easiest way. The auto writer works by having a hard disk 
+for storing a large amount of data and three plates that 
+rotate and caught by two sliders that then pull the spring 
+loaded hand to draw the desire shape.
+## Goals-
+The Goal of this project are:
+•This Automated writing and drawing device is 
+used to save the wastage of time.
+• There are a lot of automated drawing machines 
+are there. But this is useful among all.
+•By this we can make the notes in our own 
+handwriting just by giving the input to the machine. We 
+don't need to waste lots of time by sitting in front of the
+work
+• This machine will be able to draw and write the 
+assignments and other hand written notes in our own
+handwriting
+•
+By this we can save our time.
+•
+This machine can be used very easily for writing 
+we just need to give the input text and for drawing we need 
+to give the measurement as the input.
+## Proposed system
+CNC Machines are Computerized Numerical Control
+Machines which are used to draw anything or design any 
+mechanical part according to the design program fed into 
+their controller unit. Controller unit can be either 
+computer or microcontroller. CNC machines have stepper 
+and servo motors to draw the design as per the fed 
+program.
+After researching on CNC machines, I decided to build 
+my own CNC machine using locally available materials. 
+There are so a many CNC machines in the world, some of 
+which are much technical and complex to make or even 
+operate them properly. For this reason, I decided to make 
+a CNC Plotter Machine based on Arduino which is by 
+far the simplest to make.
+This DIY Arduino CNC Machine can draw most of the 
+basic shapes, texts and even cartoons. It's operation is 
+similar to the way a human hand writes. It’s faster and 
+more accurate compared to the way a human being can 
+write or draw.
+
+![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlW8TDbI-kq8qTihDbJjYZ-pvB59vhpcwwrR93fbG1GEUpP5dde1rLmVLEXgbdYS0q_6w&usqp=CAU)
 ## ELECTRONIC COMPONENTS 
+
 |SL.No|Components or parts used|Working principle|Images|
 |-----|------------------------|-----------------|------|
 |1.|Stepper motors-NEMA 17|A stepper motor is an electric motor whose main feature is that its shaft rotates by performing steps, that is, by moving by a fixed amount of degrees. This feature is obtained thanks to the internal structure of the motor, and allows to know the exact angular position of the shaft by simply counting how may steps have been performed, with no need for a sensor. This feature also makes it fit for a wide range of applications.|![Stepper Motors](https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg)
