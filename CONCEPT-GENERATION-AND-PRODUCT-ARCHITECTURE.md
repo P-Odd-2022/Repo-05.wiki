@@ -20,7 +20,7 @@
 |5.|Stopping machine|Reminder after each pattern|
 |  |   |Turn off the device|
 # FUNCTION TREE
-![.](https://raw.githubusercontent.com/P-Odd-2022/Repo-05/8c95a1ba33fb5c99ebc91e5965144e75e8175603/aJEET.jpg)
+
 # MORPHOLOGICAL CHART
 |SL.NO|FUNCTIONS|MEANS-1|MEANS-2|MEANS-3|MEANS-4|
 |-----|---------|-------|-------|-------|-------|
