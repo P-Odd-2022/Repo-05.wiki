@@ -2,12 +2,12 @@
 
 |Sl No|Functions from user perspective|Functions from designer perspective|
 |-----|-------------------------------|-----------------------------------|
-|1.|Detect response from user|Accept the response|
+|1.|Accept response from user|Accept the response|
 |  |       |Recognize the response|
 |  |      |Display the response|
 |  |    |Start the model|
 |2.|Indication of power|Sensing the power|
-|  |   |Indication through bulbs|
+|  |   |Indication through LED|
 |3.|Draw pattern|Select the pattern|
 |  |  |Display the pattern|
 |  |  |Choose a colour|
@@ -17,11 +17,7 @@
 |  |  |Hold the pen firmly|
 |  |  |Drawing the pattern with less friction|
 |  |  |Easily movable along different directions|
-|5.|Speed|Display various speeds|
-|  | |Select the speed|
-| |  |Accept the speed|
-|  |  |Indicate the selected speed|
-|6.|Stopping machine|Reminder after each pattern|
+|5.|Stopping machine|Reminder after each pattern|
 |  |   |Turn off the device|
 # FUNCTION TREE
 ![.](https://raw.githubusercontent.com/P-Odd-2022/Repo-05/8c95a1ba33fb5c99ebc91e5965144e75e8175603/aJEET.jpg)
