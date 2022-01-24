@@ -12,7 +12,7 @@
 |  |  |Display the pattern|
 |  |  |Choose a colour|
 |  |  |Draw the selected pattern|
-|4.|Smooth working|Sense the paper|
+| |Ease|Sense the paper|
 |  |  |Handle the paper smoothly|
 |  |  |Hold the pen firmly|
 |  |  |Drawing the pattern with less friction|
