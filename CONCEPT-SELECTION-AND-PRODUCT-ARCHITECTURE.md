@@ -13,12 +13,12 @@
 
 |DESIGN OBJECTIVE|WEIGHT|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|
 |----------------|------|---------|---------|---------|---------|
-|BUDGET|5||||DATUM|
-|EASE OF USE|7||||DATUM|
-|SPACE|6||||DATUM|
-|SAFETY|8||||DATUM|
-|AESTHETIC|4||||DATUM|
-|PORTABLE|5||||DATUM|
-|+ SCORE||||0|
-|- SCORE||||0|
-|TOTAL SCORE||||0|
+|BUDGET|5|||DATUM||
+|EASE OF USE|7|||DATUM||
+|SPACE|6|||DATUM||
+|SAFETY|8|||DATUM||
+|AESTHETIC|4|||DATUM||
+|PORTABLE|5|||DATUM||
+|+ SCORE|||0||
+|- SCORE|||0||
+|TOTAL SCORE|||0||
