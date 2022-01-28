@@ -24,3 +24,9 @@
 |TOTAL SCORE||27|9|0|-8|
 # Functional Clustering
 ![](https://user-images.githubusercontent.com/97141868/151347915-a7336463-618f-4d18-9771-cb38573350a0.png)
+# SUBSYSTEM LIST
+|Sl No| Subsystems |
+|-----|------------|
+|1.   | Signal sensing system|
+|2.   | Pattern system       |
+|3.   | Control system       | 
