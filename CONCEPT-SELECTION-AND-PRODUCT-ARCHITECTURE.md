@@ -30,3 +30,9 @@
 |1.   | Signal sensing system|
 |2.   | Pattern system       |
 |3.   | Control system       | 
+# Interactions between subsystems
+|Signal sensing system| Pattern system| Control system|
+|---------------------|---------------|---------------|
+|Material Interaction|    |     |
+|Data Interaction|   |   |
+|Spatial Interaction|   |    |
