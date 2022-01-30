@@ -34,5 +34,5 @@
 |Signal sensing system| Pattern system| Control system|
 |---------------------|---------------|---------------|
 |Material Interaction|    |     |
-|Data Interaction|  ✔️  |   |
+|Data Interaction|    ✔️  |   |
 |Spatial Interaction|   |    |
