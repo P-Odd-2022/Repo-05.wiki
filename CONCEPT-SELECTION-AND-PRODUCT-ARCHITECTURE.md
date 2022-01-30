@@ -33,6 +33,6 @@
 # Interactions between subsystems
 |Signal sensing system| Pattern system| Control system|
 |---------------------|---------------|---------------|
-|Material Interaction|    |     |
+|Material Interaction| ❌   | ❌    |
 |Data Interaction|    ✔️  |✔️   |
-|Spatial Interaction|   |    |
+|Spatial Interaction| ❌  |  ❌  |
